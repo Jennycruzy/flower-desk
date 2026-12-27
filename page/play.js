@@ -10,9 +10,9 @@ function open(o){
   for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.id===o.id);
   $('who').textContent='Message from '+o.customer;const m=$('msg');m.textContent='';m.classList.remove('shown');
   const spots=Object.entries(o.spots).map(([k,t])=>[o.message.indexOf(t),k,t]).sort((a,b)=>a[0]-b[0]);let at=0;
-  for(const [i,k,t] of spots){m.append(o.message.slice(at,i));const b=el('button','p',t);b.type='button';b.dataset.k=k;b.setAttribute('aria-pressed','false');
-    const n=o.doubts.filter(d=>d.topic===k).length,c=el('span','n'+(n?'':' zero'),n);c.setAttribute('aria-label',n+(n===1?" worry":" worries"));b.append(c);
-    b.onclick=()=>{if(m.classList.contains('shown'))return list(k);picked.has(k)?picked.delete(k):picked.add(k);b.setAttribute('aria-pressed',picked.has(k))};m.append(b);at=i+t.length}
+  for(const [i,k,t] of spots){m.append(o.message.slice(at,i));const b=el('span','p',t);b.tabIndex=0;b.setAttribute('role','button');b.dataset.k=k;b.setAttribute('aria-pressed','false');
+    const n=o.doubts.filter(d=>d.topic===k).length,c=el('span','n'+(n?'':' zero'),n);c.setAttribute('aria-label',n+(n===1?" worry":" worries"));b.append('\u2060');b.append(c);
+    b.onclick=()=>{if(m.classList.contains('shown'))return list(k);picked.has(k)?picked.delete(k):picked.add(k);b.setAttribute('aria-pressed',picked.has(k))};b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();b.onclick()}};m.append(b);at=i+t.length}
   m.append(o.message.slice(at));
   $('t').textContent='What would you worry about?';$('hint').textContent='Tap the parts of the message that worry you.';$('res').textContent='';$('go').hidden=false;
   for(const i of ['ask','reply','fix','side'])$(i).hidden=true;$('src').textContent='A made-up order. The AI’s thinking and replies are a real recording, run 1 for this order.';

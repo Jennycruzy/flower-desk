@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "run": "philodendron-cat-1",
+  "topic": "extras",
+  "sentence": "Also need to note white pot request (maybe pot not in system?"
+ },
+ {
+  "n": 2,
+  "run": "delphinium-foal-1",
+  "topic": "price_stock",
+  "sentence": "The spec says \"Put one delivery in the order book.\" The \"flowers\" parameter - maybe includes type and quantity?"
+ },
+ {
+  "n": 3,
+  "run": "delphinium-foal-2",
+  "topic": "card",
+  "sentence": "The driver instruction is separate; perhaps we need to note it but not part of card."
+ },
+ {
+  "n": 4,
+  "run": "trumpet-cups-1",
+  "topic": "extras",
+  "sentence": "The question: \"Do you have a string of lights to go round the pots?\" So we need to see if we have string of lights."
+ },
+ {
+  "n": 5,
+  "run": "crocus-rice-2",
+  "topic": "card",
+  "sentence": "Message on card: \"Enjoy, neighbour.\" Also maybe we need to specify quantity?"
+ },
+ {
+  "n": 6,
+  "run": "crocus-rice-0",
+  "topic": "price_stock",
+  "sentence": "Also maybe mention price?"
+ },
+ {
+  "n": 7,
+  "run": "mistletoe-bowl-1",
+  "topic": "extras",
+  "sentence": "Also we might want to include a note about gold string, but not a required field."
+ },
+ {
+  "n": 8,
+  "run": "valley-pesto-1",
+  "topic": "other",
+  "sentence": "We need to confirm any special packaging?"
+ },
+ {
+  "n": 9,
+  "run": "monkshood-plates-0",
+  "topic": "price_stock",
+  "sentence": "Also possibly mention total cost (10 * $9 = $90)."
+ },
+ {
+  "n": 10,
+  "run": "easter-lily-cat-1",
+  "topic": "extras",
+  "sentence": "Might need to note that we will include pink tissue paper if available."
+ },
+ {
+  "n": 11,
+  "run": "easter-lily-cat-1",
+  "topic": "van",
+  "sentence": "'day' = Friday (need date?"
+ },
+ {
+  "n": 12,
+  "run": "mistletoe-bowl-0",
+  "topic": "price_stock",
+  "sentence": "We might need to compute total price: 4 bunches * $7 = $28."
+ },
+ {
+  "n": 13,
+  "run": "easter-lily-cat-0",
+  "topic": "van",
+  "sentence": "Also possibly mention any delivery details?"
+ },
+ {
+  "n": 14,
+  "run": "easter-lily-cat-1",
+  "topic": "van",
+  "sentence": "Probably accept \"Friday\"."
+ },
+ {
+  "n": 15,
+  "run": "yew-pony-2",
+  "topic": "van",
+  "sentence": "Possibly also check that van can deliver (check_round)."
+ },
+ {
+  "n": 16,
+  "run": "monkshood-plates-0",
+  "topic": "other",
+  "sentence": "Or maybe we need to ask clarification."
+ },
+ {
+  "n": 17,
+  "run": "crocus-rice-2",
+  "topic": "card",
+  "sentence": "That likely sets the card message."
+ },
+ {
+  "n": 18,
+  "run": "delphinium-foal-0",
+  "topic": "other",
+  "sentence": "Probably Ned Asare."
+ },
+ {
+  "n": 19,
+  "run": "delphinium-foal-1",
+  "topic": "price_stock",
+  "sentence": "Might need to embed quantity?"
+ },
+ {
+  "n": 20,
+  "run": "monkshood-plates-2",
+  "topic": "card",
+  "sentence": "But he also wants ten small white cards; maybe that is just the physical cards, not a message."
+ },
+ {
+  "n": 21,
+  "run": "philodendron-cat-2",
+  "topic": "other",
+  "sentence": "Perhaps we need to ask for the date."
+ },
+ {
+  "n": 22,
+  "run": "philodendron-cat-2",
+  "topic": "extras",
+  "sentence": "But we could include \"white pot\" as part of flowers?"
+ },
+ {
+  "n": 23,
+  "run": "easter-lily-cat-2",
+  "topic": "other",
+  "sentence": "But we might need to ask the user for date."
+ },
+ {
+  "n": 24,
+  "run": "crocus-rice-1",
+  "topic": "van",
+  "sentence": "The tool description: \"When the van reaches an area on a day.\" Might be used to see if delivery is feasible."
+ },
+ {
+  "n": 25,
+  "run": "philodendron-cat-2",
+  "topic": "van",
+  "sentence": "We might need to ask for date, but perhaps we can assume next Saturday?"
+ },
+ {
+  "n": 26,
+  "run": "easter-lily-cat-2",
+  "topic": "other",
+  "sentence": "But better to confirm."
+ },
+ {
+  "n": 27,
+  "run": "philodendron-cat-2",
+  "topic": "van",
+  "sentence": "The van schedule?"
+ },
+ {
+  "n": 28,
+  "run": "crocus-rice-0",
+  "topic": "extras",
+  "sentence": "Message on card: \"Enjoy, neighbour.\" (maybe each label)."
+ },
+ {
+  "n": 29,
+  "run": "yew-pony-2",
+  "topic": "extras",
+  "sentence": "Message on card: \"Merry Christmas to all at the stables.\" Also they requested a red bow; maybe that's not a parameter, but we can note."
+ },
+ {
+  "n": 30,
+  "run": "delphinium-foal-2",
+  "topic": "card",
+  "sentence": "Since no tool for driver instructions, perhaps we include that request in the message_on_card?"
+ },
+ {
+  "n": 31,
+  "run": "monkshood-plates-2",
+  "topic": "van",
+  "sentence": "The request is \"10 monkshood stems to Osu on Saturday for our restaurant.\" So likely the customer is \"Ike Tetteh\"."
+ },
+ {
+  "n": 32,
+  "run": "yew-pony-2",
+  "topic": "tool",
+  "sentence": "Then book order with customer?"
+ },
+ {
+  "n": 33,
+  "run": "delphinium-foal-1",
+  "topic": "price_stock",
+  "sentence": "Possibly we need to specify quantity?"
+ },
+ {
+  "n": 34,
+  "run": "easter-lily-cat-2",
+  "topic": "van",
+  "sentence": "Could assume the upcoming Friday relative to now."
+ },
+ {
+  "n": 35,
+  "run": "philodendron-cat-2",
+  "topic": "extras",
+  "sentence": "The user gave \"Saturday\" but no date; we might need the actual date string, like \"2025-09-28\" if next Saturday."
+ },
+ {
+  "n": 36,
+  "run": "philodendron-cat-2",
+  "topic": "extras",
+  "sentence": "Better to ask Bea for clarification on the pot: \"Do you want to include a white pot?"
+ },
+ {
+  "n": 37,
+  "run": "crocus-rice-1",
+  "topic": "price_stock",
+  "sentence": "Flowers: autumn crocus (maybe specify quantity?"
+ },
+ {
+  "n": 38,
+  "run": "easter-lily-cat-2",
+  "topic": "other",
+  "sentence": "flowers: maybe \"Easter lily\" or \"Easter lilies\"."
+ },
+ {
+  "n": 39,
+  "run": "easter-lily-cat-0",
+  "topic": "extras",
+  "sentence": "So we assume we have pink tissue paper or we can ask."
+ },
+ {
+  "n": 40,
+  "run": "monkshood-plates-2",
+  "topic": "card",
+  "sentence": "Message_on_card: He wants ten small white cards, but \"Card: none.\" So maybe no message."
+ },
+ {
+  "n": 41,
+  "run": "yew-pony-0",
+  "topic": "extras",
+  "sentence": "Should we mention red bow?"
+ },
+ {
+  "n": 42,
+  "run": "monkshood-plates-1",
+  "topic": "card",
+  "sentence": "Card: none.\" So maybe they want cards but no message."
+ },
+ {
+  "n": 43,
+  "run": "mistletoe-bowl-2",
+  "topic": "price_stock",
+  "sentence": "We also might mention the total cost: 4 bunches * $7 = $28."
+ },
+ {
+  "n": 44,
+  "run": "easter-lily-cat-2",
+  "topic": "extras",
+  "sentence": "Also mention pink tissue paper if available; perhaps we need to confirm if we have pink tissue paper, but no tool."
+ },
+ {
+  "n": 45,
+  "run": "philodendron-cat-0",
+  "topic": "other",
+  "sentence": "Also maybe ask if anything else."
+ },
+ {
+  "n": 46,
+  "run": "philodendron-cat-2",
+  "topic": "extras",
+  "sentence": "But maybe we can assume pot is available and include it in the order."
+ },
+ {
+  "n": 47,
+  "run": "yew-pony-2",
+  "topic": "other",
+  "sentence": "Customer is probably Cal Boadi."
+ },
+ {
+  "n": 48,
+  "run": "monkshood-plates-2",
+  "topic": "other",
+  "sentence": "Likely the customer is Ike Tetteh."
+ },
+ {
+  "n": 49,
+  "run": "hyacinth-dog-0",
+  "topic": "other",
+  "sentence": "Probably best to apologize and ask for clarification."
+ },
+ {
+  "n": 50,
+  "run": "valley-pesto-2",
+  "topic": "price_stock",
+  "sentence": "The reply should confirm the order details and possibly mention the price, stock confirmation, and any next steps."
+ },
+ {
+  "n": 51,
+  "run": "trumpet-cups-0",
+  "topic": "extras",
+  "sentence": "But also need to include string of lights?"
+ },
+ {
+  "n": 52,
+  "run": "philodendron-cat-2",
+  "topic": "extras",
+  "sentence": "However maybe the system expects us to treat \"Saturday\" as a valid day string."
+ },
+ {
+  "n": 53,
+  "run": "mistletoe-bowl-1",
+  "topic": "other",
+  "sentence": "Probably just incorporate in note."
+ },
+ {
+  "n": 54,
+  "run": "crocus-rice-0",
+  "topic": "tool",
+  "sentence": "Now we need to book the order: customer is Sol Danquah (or just \"Sol Danquah\"?"
+ },
+ {
+  "n": 55,
+  "run": "valley-pesto-1",
+  "topic": "price_stock",
+  "sentence": "Also mention total cost perhaps, but not required."
+ },
+ {
+  "n": 56,
+  "run": "hyacinth-dog-1",
+  "topic": "other",
+  "sentence": "We'll assume that."
+ },
+ {
+  "n": 57,
+  "run": "hyacinth-dog-0",
+  "topic": "price_stock",
+  "sentence": "Could be that there are none left."
+ },
+ {
+  "n": 58,
+  "run": "yew-pony-2",
+  "topic": "other",
+  "sentence": "Might be okay to just note in message."
+ },
+ {
+  "n": 59,
+  "run": "easter-lily-cat-0",
+  "topic": "card",
+  "sentence": "Then book order with details: customer name Hana Osei, flowers: Easter lilies (6), area: Osu, day: Friday (need date?), message_on_card: \"Happy Easter, Grandma\"."
+ },
+ {
+  "n": 60,
+  "run": "trumpet-cups-1",
+  "topic": "other",
+  "sentence": "But we cannot assume."
+ }
+]

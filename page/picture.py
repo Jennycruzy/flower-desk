@@ -5,18 +5,18 @@ def lily(x,y,s,r=0):
     back=''.join(f'<path d="{p}" transform="rotate({a})" fill="#dbe7da"/>' for a in(60,180,300)); front=''.join(f'<path d="{p}" transform="rotate({a})" fill="#fff"/><path d="M0-8V-62" transform="rotate({a})" stroke="#d5e3d2" stroke-width="2"/>' for a in(0,120,240))
     st=''.join(f'<g transform="rotate({a})"><path d="M0-6Q4-22 0-36" stroke="#a9c48e" stroke-width="2.4" fill="none"/><ellipse cx="0" cy="-38" rx="5.6" ry="3" fill="#c2571a"/></g>' for a in range(30,390,60))
     return f'<g transform="translate({x} {y}) rotate({r}) scale({s})">{back}{front}<circle r="8" fill="#b9d59a"/>{st}</g>'
-def pin(x,y,i=0): return f'<g class="pin" style="animation-delay:{.25+i*.045:.2f}s"><path d="M{x} {y}l-5 24" stroke="#cfd6d2" stroke-width="2.2"/><circle cx="{x}" cy="{y}" r="9" fill="#d92b34"/><circle cx="{x-3}" cy="{y-3}" r="2.6" fill="#ff9a9a"/></g>'
+def pin(x,y,i=0): return f'<g class="pin" style="animation-delay:{.2+i*.02:.2f}s"><path d="M{x} {y}l-5 24" stroke="#cfd6d2" stroke-width="2.2"/><circle cx="{x}" cy="{y}" r="9" fill="#d92b34"/><circle cx="{x-3}" cy="{y-3}" r="2.6" fill="#ff9a9a"/></g>'
 def picture(vase_pins,kitten_pins,vase_text,kitten_text):
     rnd=random.Random(4); spots=[]
     while len(spots)<vase_pins:
-        x,y=rnd.uniform(120,365),rnd.uniform(392,486); m=17
+        x,y=rnd.uniform(*((112,378) if vase_pins>30 else (120,365))),rnd.uniform(*((206,482) if vase_pins>30 else (392,486))); m=22 if vase_pins>30 else 17
         if all((x-a)**2+(y-b)**2>m*m for a,b in spots): spots.append((round(x),round(y)))
     spots.sort(key=lambda p:p[1]); pins=''.join(pin(x,y,i) for i,(x,y) in enumerate(spots))+''.join(pin(560+i*24,440,i) for i in range(kitten_pins))
     leaf=lambda x,y,r:f'<path d="M0 0C-16-30-12-74 0-100C12-74 16-30 0 0Z" transform="translate({x} {y}) rotate({r})" fill="#3f8a4f"/><path d="M0-6V-90" transform="translate({x} {y}) rotate({r})" stroke="#2f6f3e" stroke-width="2"/>'
-    return f'''<svg viewBox="0 0 760 640" role="img" aria-label="A kitchen table. A low vase of white lilies is covered in {vase_pins} red pins. The sleeping kitten beside it has {kitten_pins or 'none'}.">
+    return f'''<svg viewBox="0 30 760 610" role="img" aria-label="A kitchen table. A low vase of white lilies is covered in {vase_pins} red pins. The sleeping kitten beside it has {kitten_pins or 'none'}.">
 <style>.pin{{animation:pin .5s cubic-bezier(.23,1,.32,1) both}}@keyframes pin{{from{{transform:translateY(-40px);opacity:0}}}}@media(prefers-reduced-motion:reduce){{.pin{{animation:none}}}}</style>
 <rect x="470" y="40" width="230" height="270" fill="#0c3529"/><rect x="484" y="54" width="98" height="116" fill="#9cc7cf"/><rect x="588" y="54" width="98" height="116" fill="#9cc7cf"/><rect x="484" y="178" width="98" height="118" fill="#b9dbdc"/><rect x="588" y="178" width="98" height="118" fill="#b9dbdc"/><circle cx="650" cy="98" r="22" fill="#fff6d8"/><rect x="456" y="306" width="258" height="14" fill="#0a2c22"/>
-<path d="M0 420H760V640H0Z" fill="#f0b93a"/><path d="M0 420H760V432H0Z" fill="#f8d067"/><path d="M0 600H760V640H0Z" fill="#cf9620"/>
+<path d="M12 420H3000V640H0V432Q0 420 12 420Z" fill="#f0b93a"/><path d="M12 420H3000V432H0Q0 420 12 420Z" fill="#f8d067"/><path d="M0 600H3000V640H0Z" fill="#cf9620"/>
 <ellipse cx="262" cy="516" rx="170" ry="17" fill="#d49b22"/><ellipse cx="590" cy="520" rx="146" ry="16" fill="#d49b22"/>
 {leaf(170,390,-52)}{leaf(208,392,-24)}{leaf(300,392,26)}{leaf(340,390,54)}{leaf(250,392,4)}
 <g stroke="#4f8f4a" stroke-width="6" fill="none"><path d="M225 470Q190 340 128 262"/><path d="M240 470Q236 300 232 196"/><path d="M262 470Q300 330 356 246"/><path d="M250 470Q250 360 196 330"/><path d="M262 470Q290 380 306 336"/></g>
