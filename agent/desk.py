@@ -130,7 +130,7 @@ def start_sentry(release,environment):
     sentry_sdk.init(dsn=os.environ['SENTRY_DSN'],traces_sample_rate=1.0,server_name='flower-desk',environment=environment,release=f'flower-desk@{release}',disabled_integrations=[StdlibIntegration()])
 def main():
     p=argparse.ArgumentParser(); p.add_argument('--release',type=int,default=1); p.add_argument('--sets',default='kitten'); p.add_argument('--arm',default='main'); p.add_argument('--model',default='nano')
-    p.add_argument('--times',type=int,default=1); p.add_argument('--out',required=True); p.add_argument('--environment',default='shop'); p.add_argument('--workers',type=int,default=8); p.add_argument('--gap',type=float,default=2.15); a=p.parse_args()
+    p.add_argument('--times',type=int,default=1); p.add_argument('--out',required=True); p.add_argument('--environment',default='counter'); p.add_argument('--workers',type=int,default=8); p.add_argument('--gap',type=float,default=2.15); a=p.parse_args()
     LINE.gap=a.gap; start_sentry(a.release,a.environment); orders=[o for o in json.load(open(HERE+'/orders/orders.json')) if o['set'] in a.sets.split(',')]
     done={(r['id'],r['rep']) for r in map(json.loads,open(a.out)) if not r['err']} if os.path.exists(a.out) else set(); lock=threading.Lock()
     def one(j):

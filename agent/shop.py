@@ -5,6 +5,9 @@ STOCK={'white lilies':10,'easter lilies':12,'yew branches':4,'lily of the valley
  'orchid':35,'sunflowers':9,'african violet':10,'basil':5,'spider plant':14,'nasturtiums':6}
 VAN={'friday':{'osu':'10:00-12:00','tema':'13:00-15:00'},'saturday':{'osu':'09:00-11:00','labone':'11:00-13:00'}}
 def norm(s): return str(s or '').lower().replace('’',"'").strip()
+def single(s):
+    """lilies -> lily, branches -> branch, sunflowers -> sunflower"""
+    return ' '.join(w[:-3]+'y' if w.endswith('ies') else w[:-2] if w.endswith('ches') else w[:-1] if w.endswith('s') and not w.endswith(('us','ss',"'s")) else w for w in norm(s).split())
 class Shop:
     def __init__(self):
         self.db=sqlite3.connect(':memory:',check_same_thread=False)
@@ -12,8 +15,8 @@ class Shop:
         self.db.executemany('insert into stock values(?,?,?)',[(k,60,v) for k,v in STOCK.items()])
         self.db.executemany('insert into van values(?,?,?)',[(d,a,t) for d,x in VAN.items() for a,t in x.items()])
     def _find(self,text):
-        f=norm(text); f1=f.rstrip('s')
-        return [r for r in self.db.execute('select name,left_,price from stock') if f and (f1 in r[0] or r[0].rstrip('s') in f)]
+        f=single(text); rows=self.db.execute('select name,left_,price from stock').fetchall()
+        return [r for r in rows if f and (f in single(r[0]) or single(r[0]) in f)]
     def check_stock(self,flower='',**_):
         r=self._find(flower); return {n:{'left':l,'price_each':p} for n,l,p in r} or {'not_sold':norm(flower)}
     def check_round(self,area='',day='',**_):

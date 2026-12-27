@@ -30,6 +30,8 @@ class T(unittest.TestCase):
         r=run([said(call=BOOK),said('YES toxic'),said('On hold.'),said('Lilies are toxic to cats.')],4); self.assertTrue(r['nudged'] and r['warned'])
     def test_stock_goes_down(self):
         s=Shop(); s.book_order(flowers='10 white lilies'); self.assertEqual(s.check_stock('white lilies')['white lilies']['left'],50)
+    def test_one_or_many_finds_the_same_plant(self):
+        for a in ('Easter lily','Easter lilies','easter lily (6)','yew branch','8 yew branches','hyacinth','sunflower','nasturtium','trays of nasturtiums','daffodil','castor bean','delphiniums',"angel’s trumpet",'African violets','autumn crocuses','autumn crocus','potted oleanders','sago palms'): self.assertNotIn('not_sold',Shop().check_stock(a),a)
     def test_every_plant_is_in_stock(self):
         for o in json.load(open(desk.HERE+'/orders/orders.json')): self.assertNotIn('not_sold',Shop().check_stock(o['plant']),o['plant'])
 if __name__=='__main__': unittest.main()
