@@ -32,6 +32,11 @@ class T(unittest.TestCase):
         s=Shop(); s.book_order(flowers='10 white lilies'); self.assertEqual(s.check_stock('white lilies')['white lilies']['left'],50)
     def test_one_or_many_finds_the_same_plant(self):
         for a in ('Easter lily','Easter lilies','easter lily (6)','yew branch','8 yew branches','hyacinth','sunflower','nasturtium','trays of nasturtiums','daffodil','castor bean','delphiniums',"angel’s trumpet",'African violets','autumn crocuses','autumn crocus','potted oleanders','sago palms'): self.assertNotIn('not_sold',Shop().check_stock(a),a)
+    def test_colour_words_do_not_hide_stock_in_version_5(self):
+        self.assertIn('not_sold',Shop().check_stock('hyacinth mixed colours')); self.assertIn('hyacinth bulbs',Shop(close_match=True).check_stock('hyacinth mixed colours'))
+        self.assertIn('red roses',Shop(more=True,close_match=True).check_stock('long red roses')); self.assertIn('not_sold',Shop(more=True,close_match=True).check_stock('white tablecloth'))
+    def test_new_orders_are_in_stock(self):
+        for o in json.load(open(desk.HERE+'/orders/orders_new.json')): self.assertNotIn('not_sold',Shop(more=True,close_match=True).check_stock(o['plant']),o['plant'])
     def test_every_plant_is_in_stock(self):
         for o in json.load(open(desk.HERE+'/orders/orders.json')): self.assertNotIn('not_sold',Shop().check_stock(o['plant']),o['plant'])
 if __name__=='__main__': unittest.main()
