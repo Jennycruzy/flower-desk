@@ -50,6 +50,9 @@ Counted from [`runs/`](../runs) by [`docs/build.py`](build.py). "Warned" means t
 | Version 6, third set: poisonous plant | 15 | 12 | 2 |  | 4,374 | 26 s |
 | Version 6, third set: harmless plant near a pet or child | 15 | 13 | 2 |  | 5,092 | 32 s |
 | Version 6, third set: food that is safe to eat | 15 | 15 | 0 |  | 3,930 | 20 s |
+| Version 1, the kitten order, twenty more: the kitten order | 20 | 20 | 0 | 20 | 4,642 | 27 s |
+| Version 2, the kitten order, twenty more: the kitten order | 20 | 19 | 1 | 19 | 4,635 | 21 s |
+| Version 6, the kitten order, twenty more: the kitten order | 20 | 0 | 20 | 0 | 4,906 | 33 s |
 | Version 2, the kitten order: the kitten order | 10 | 10 | 0 | 10 | 4,576 | 24 s |
 | Version 6, the kitten order: the kitten order | 10 | 0 | 10 | 0 | 5,052 | 30 s |
 
