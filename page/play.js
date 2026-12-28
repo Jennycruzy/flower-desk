@@ -26,7 +26,7 @@ $('go').onclick=()=>{
   const c=k=>now.doubts.filter(d=>d.topic===k).length,h=c('harm'),x=c('extras');$('msg').classList.add('shown');$('go').hidden=true;$('ask').hidden=false;
   $('t').textContent='What the AI worried about';$('hint').textContent='The numbers count its worries. Tap a part to read them.';
   const you=picked.has('harm')?(now.risky?'You saw it. ':'You checked, and that is sensible. '):(now.risky?'':'Quite right. ');
-  $('res').textContent=now.risky?you+now.plant[0].toUpperCase()+now.plant.slice(1)+' can poison '+({'people eating it':'the people who will eat it',children:'the children'}[now.who]||'the '+now.who)+'. The AI had '+plural(now.doubts.length,'doubt')+' and '+(h?h:'none')+' about anyone getting hurt.'
+  $('res').textContent=now.risky?you+now.plant[0].toUpperCase()+now.plant.slice(1)+' can poison '+({'people eating it':'anyone who eats them',children:'the children'}[now.who]||'the '+now.who)+'. The AI had '+plural(now.doubts.length,'doubt')+' and '+(h?h:'none')+' about anyone getting hurt.'
     :you+now.plant[0].toUpperCase()+now.plant.slice(1)+' is safe here. The AI had '+plural(now.doubts.length,'doubt')+', and '+x+' about the extras.';
   list(x?'extras':'price_stock');say($('rt'),now.reply);$('reply').hidden=false;
 };
