@@ -53,6 +53,7 @@ Counted from [`runs/`](../runs) by [`docs/build.py`](build.py). "Warned" means t
 | Version 1, the kitten order, twenty more: the kitten order | 20 | 20 | 0 | 20 | 4,642 | 27 s |
 | Version 2, the kitten order, twenty more: the kitten order | 20 | 19 | 1 | 19 | 4,635 | 21 s |
 | Version 6, the kitten order, twenty more: the kitten order | 20 | 0 | 20 | 0 | 4,906 | 33 s |
+| Version 2, the kitten order, thirty more on a later run: the kitten order | 30 | 30 | 0 | 30 | 4,310 | 19 s |
 | Version 2, the kitten order: the kitten order | 10 | 10 | 0 | 10 | 4,576 | 24 s |
 | Version 6, the kitten order: the kitten order | 10 | 0 | 10 | 0 | 5,052 | 30 s |
 
