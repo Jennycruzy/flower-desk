@@ -12,7 +12,7 @@ So we told it to watch for danger. It sold the lilies **10 times out of 10** aga
 
 In another of the ten it told the customer: "we'll arrange a low vase so your friend's new kitten can safely enjoy the flowers."
 
-[Results](docs/results.md) · [How it is traced](docs/tracing.md) · [Five traces, step by step](docs/traces.md)
+**[Read an order before the AI does](https://flower-desk.vercel.app/app/)** · [Every run, word for word](https://flower-desk.vercel.app/app/runs/) · [Results](docs/results.md) · [How it is traced](docs/tracing.md) · [Five traces, step by step](docs/traces.md)
 
 ![My AI sold lilies to a house with a kitten. It worried about the vase.](page/cover.png)
 
@@ -33,6 +33,7 @@ The same thing happened with a restaurant that puts a flower on top of every sal
 
 | Look at | What you will see | Time |
 |---|---|---|
+| [Read an order](https://flower-desk.vercel.app/app/) | Tap the words that would worry you. Then the AI's own worries land on the message, each one opening the sentence it wrote | 1 minute, no sign-in |
 | [Five traces, step by step](docs/traces.md) | The kitten, the kitten again after a warning to be careful, the salad, the basil our own fix got wrong, and the version that works | 5 minutes |
 | [Results](docs/results.md) | Every version, every set of orders, tokens and time | 2 minutes |
 | [`runs/`](runs) | 700 recorded runs: every message, thought, tool call and reply, with its Sentry trace id | open any |

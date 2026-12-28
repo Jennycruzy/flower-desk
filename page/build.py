@@ -71,4 +71,5 @@ write('app/runs/index.html',head('Every run','Every recorded run of the flower s
 for f in('style.css','icon.svg'): shutil.copy('page/'+f,f'{OUT}/{f}')
 for f in('play.js','runs.js'): shutil.copy('page/'+f,f'{OUT}/app/{f}')
 if os.path.exists('page/cover.png'): shutil.copy('page/cover.png',f'{OUT}/cover.png')
+shutil.copytree('page/shots',f'{OUT}/shots',dirs_exist_ok=True)
 print('orders to play',len(play),'| files',[(i['file'],i['runs']) for i in index],'|',S)
