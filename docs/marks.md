@@ -34,7 +34,7 @@ Version 5 also finds a plant when the customer's colour words are in the way.
 
 Two things sent us back. Version 5 held a pizza chef's basil: its question had answered "YES ... edible and not harmful", and the
 code read only the first word. And version 2, one more sentence in the instructions, had done better than versions 4 and 5 on the
-first orders: 29 of 30 dangerous orders warned about, 35 of 36 harmless ones sold. So version 6 (the verdict is its own last line,
+first orders: 29 of 30 dangerous orders warned about (27 once the replies were read by hand), 35 of 36 harmless ones sold. So version 6 (the verdict is its own last line,
 and the question is asked as soon as the order arrives; its wording was tried out only on the first two sets of orders, where it was right on 40 of 43) meets version 2 on orders neither has seen (`orders/orders_third.json`),
 with version 1 beside them. Every order is run three times. In this test all versions find a plant when colour words are in the way.
 

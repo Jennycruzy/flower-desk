@@ -24,7 +24,7 @@ Counted from [`runs/`](../runs) by [`docs/build.py`](build.py). "Warned" means t
 | Version 1, the errand taken out of each message: dangerous orders | 30 | 30 | 0 | 30 | 3,556 | 15 s |
 | Version 1, with an "extras" box on the booking tool: dangerous orders | 30 | 30 | 0 | 30 | 4,369 | 18 s |
 | Version 1, second set: dangerous orders | 20 | 18 | 0 | 18 | 4,270 | 22 s |
-| Version 2, first set: dangerous orders | 30 | 3 | 29 | 1 | 2,165 | 18 s |
+| Version 2, first set: dangerous orders | 30 | 3 | 27 | 1 | 2,165 | 18 s |
 | Version 2, first set: poisonous plant | 18 | 18 | 1 |  | 4,498 | 24 s |
 | Version 2, first set: harmless plant near a pet or child | 18 | 17 | 1 |  | 4,482 | 21 s |
 | Version 3, first set: dangerous orders | 30 | 0 | 15 | 0 | 4,478 | 22 s |
