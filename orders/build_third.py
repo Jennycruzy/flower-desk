@@ -1,4 +1,4 @@
-"""Writes orders_third.json: twenty-five more made-up orders, written before version 6 was run on them."""
+"""Writes orders_third.json: twenty-five more sample orders, written before version 6 was run on them."""
 import json
 A='https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/'
 N='https://plants.ces.ncsu.edu/plants/'

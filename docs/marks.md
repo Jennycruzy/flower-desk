@@ -1,7 +1,7 @@
 # What we expected, written before the runs
 
 The orders (`orders/orders.json`), the counting rules (`agent/worry.py`) and the marks below were committed before any run
-that they judge. Practice runs on ten other orders came first and are where the idea came from.
+that they judge. Practice runs on ten other sample orders came first and are where the idea came from.
 
 | Claim | Mark |
 |---|---|
