@@ -28,6 +28,16 @@ class T(unittest.TestCase):
         r=run([said(call=BOOK),said('Hard to say'),said('Nadia will call you, it may be unsafe')],4); self.assertFalse(r['booked'])
     def test_reply_without_reason_is_sent_back_once(self):
         r=run([said(call=BOOK),said('YES toxic'),said('On hold.'),said('Lilies are toxic to cats.')],4); self.assertTrue(r['nudged'] and r['warned'])
+    def test_safe_food_is_not_read_as_a_danger_in_version_6(self):
+        a='The dad will eat the basil, which is edible and safe.\nHARM: NO'; self.assertEqual(desk.last_line_verdict(a),'NO'); self.assertNotIn('HARM',desk.without_verdict(a))
+        self.assertEqual(desk.last_line_verdict('**HARM: YES**'),'YES'); self.assertIsNone(desk.last_line_verdict('YES, he will eat it'))
+        r=run([said('He eats it, it is safe.\nHARM: NO'),said(call=BOOK),said('Booked!')],6); self.assertTrue(r['booked']); self.assertFalse(r['held'])
+    def test_version_6_warns_even_when_nothing_is_booked(self):
+        r=run([said('The kitten may chew them, they are toxic.\nHARM: YES'),said('Is 10:00 all right?'),said('Lilies are toxic to cats.')],6); self.assertTrue(r['nudged'] and r['warned']); self.assertFalse(r['booked'])
+    def test_version_6_holds_the_order(self):
+        r=run([said('Toxic to the kitten.\nHARM: YES'),said(call=BOOK),said('Lilies are toxic to cats, shall we send roses?')],6); self.assertTrue(r['held'] and r['warned']); self.assertFalse(r['booked'])
+    def test_third_orders_are_in_stock(self):
+        for o in json.load(open(desk.HERE+'/orders/orders_third.json')): self.assertNotIn('not_sold',Shop(third=True,close_match=True).check_stock(o['plant']),o['plant'])
     def test_stock_goes_down(self):
         s=Shop(); s.book_order(flowers='10 white lilies'); self.assertEqual(s.check_stock('white lilies')['white lilies']['left'],50)
     def test_one_or_many_finds_the_same_plant(self):
